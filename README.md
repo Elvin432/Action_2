@@ -55,3 +55,10 @@ WantedBy=multi-user.target
 sudo systemctl daemon-reload
 sudo systemctl enable --now ortulu-mum-bot
 journalctl -u ortulu-mum-bot -f
+
+Roadmap
+[ ] Web Dashboard: Lightweight web interface (FastAPI) connected to SQLite to monitor live PENDING / ARMED / ACTIVE setups, trade history, and symbol-level win-rate metrics in real time.
+
+[ ] Futures Execution: Modular execution engine supporting automated position sizing, leverage management, and live/testnet futures order routing across ccxt-compatible exchanges.
+
+[ ] Vectorized Backtesting: Historical strategy validation module accounting for trading fees and slippage.
